@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AIChatApp/AIChatApp.csproj" />
+  <Project Path="AIChatBackend/AIChatBackend.csproj" />
+</Solution>

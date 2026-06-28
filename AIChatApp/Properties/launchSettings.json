@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AIChatApp (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "AIChatApp (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
